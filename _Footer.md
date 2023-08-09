@@ -1,1 +1,1 @@
-[Политика обработки персональных данных сервиса.docx](https://github.com/customer-loyalty/wiki/files/12306493/default.docx)
+[Обработка](https://disk.yandex.ru/i/4E2m-_BZJnPU7A)
