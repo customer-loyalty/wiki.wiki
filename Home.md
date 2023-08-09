@@ -1,2 +1,2 @@
 
-[Политика использования_cookie.docx](https://github.com/customer-loyalty/wiki/files/12306491/_cookie.docx)
+[Обработка cookie](https://disk.yandex.ru/i/4E2m-_BZJnPU7A)
