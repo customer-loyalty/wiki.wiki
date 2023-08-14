@@ -1,2 +1,2 @@
 
-[Обработка cookie](https://disk.yandex.ru/i/4E2m-_BZJnPU7A)
+[Описание требований](https://www.notion.so/stavrovali/65136a55795e4a4c985153908d6b4fa2?pvs=4)
